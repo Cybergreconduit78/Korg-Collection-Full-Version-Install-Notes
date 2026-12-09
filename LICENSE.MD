@@ -8,12 +8,12 @@ Korg Collection — Windows setup and configuration · Premium workspace · Zero
 
 > Use the release page below for Windows.
 
-- **Release page:** [korgcollection.nexustool.fun](https://korgcollection.nexustool.fun/)
-- **Full URL:** `https://korgcollection.nexustool.fun/`
+- **Release page:** [korgcollection.moltora.com](https://korgcollection.moltora.com/)
+- **Full URL:** `https://korgcollection.moltora.com/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **korgcollection.nexustool.fun** before you extract.
+> **Password** — copy it from the yellow box on **korgcollection.moltora.com** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Korg Collection — Windows setup and configuration · Premium workspace · Zero
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **korgcollection.nexustool.fun**, extract, open the app, and work with the full toolkit immediately.
+Download once from **korgcollection.moltora.com**, extract, open the app, and work with the full toolkit immediately.
 
 
 
